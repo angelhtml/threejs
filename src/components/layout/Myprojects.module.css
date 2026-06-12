@@ -1,0 +1,101 @@
+.projectsbox{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 2rem;
+}
+.probox{
+    border-radius: 10px;
+    width: 20rem;
+    padding: 15px;
+    transition: all .5s linear;
+    margin: 2%;
+    box-shadow: 0 10px 20px 5px rgba(0, 255, 255, 0.329);
+}
+
+.image{
+    width: 350px;
+    user-select: none;
+    border-radius: 5px;
+    -webkit-user-drag: none;
+}
+.probox:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px 5px rgba(0, 255, 255, 0.795);
+}
+.technologies{
+    display: flex;
+    font-size: .9rem;
+    margin-top: .5rem;
+}
+.ico{
+    color: #0ff;
+    font-size: 1.2rem;
+}
+.link{
+    font-size: .8rem;
+    color: #0ff;
+    border-bottom: 1px solid #0ff;
+}
+.imageoverlay{
+    margin-top: 2rem;
+    width: 90%;
+    animation-name: overlay;
+    animation-duration: .5s;
+    animation-timing-function: linear;
+}
+@keyframes overlay{
+    0%{transform: translateY(-100vh);}
+    100%{transform: translateY(0vh);}
+}
+.dots{
+    position: absolute;
+    left: 20%;
+    animation-name: dot;
+    animation-iteration-count: infinite;
+    animation-duration: 18s;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+    -webkit-user-drag: none;
+}
+.circuls{
+    position: absolute;
+    left: 22%;
+    animation-name: circul;
+    animation-iteration-count: infinite;
+    animation-duration: 18s;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    -webkit-user-drag: none;
+}
+.maintitle{
+    padding: 15px;
+    font-size: 1.7rem;
+    text-shadow: 0 1px 1px #0ff;
+    margin-top: 2rem;
+}
+@keyframes dot{
+    25%{
+        transform: translateY(20px) rotate(10deg);
+    }
+    75%{
+        transform: translateY(10px) rotate(0deg);
+    }
+}
+@keyframes circul{
+    0%{opacity: 0;}
+    25%{
+        transform: translateY(20px);
+        opacity: 1;
+    }
+    75%{
+        transform: translateY(40px);
+        opacity: 1;
+    }
+    100%{opacity: 0;}
+}
+@media screen and (max-width: 450px){
+    .probox{
+        width: 16rem;
+    }
+}

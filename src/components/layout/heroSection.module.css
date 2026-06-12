@@ -1,0 +1,106 @@
+.up_title{
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    font-family: monospace;
+    text-shadow: 0 0 10px #00ffff, 0 0 20px #ff00ff;
+    white-space: nowrap;
+    background: rgba(0,0,0,0.5);
+    padding: 8px 20px;
+    border-radius: 10px;
+    backdrop-filter: blur(4px);
+    display: flex;
+}
+
+.title{
+    font-size: 4rem;
+    margin: 0;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    word-break: break-word;
+}
+
+.subtitle{
+    font-size: 1.3rem;
+    max-width: 500px;
+    font-weight: 600;
+    backdrop-filter: blur(5px);
+    padding: 1rem;
+    border-radius: 15px;
+    word-wrap: break-word; /* Ensures long lines break */
+    white-space: normal; /* Explicitly allow wrapping */
+}
+
+.subtitle2{
+    color: #dcdcdc;
+    font-size: 1rem;
+    max-width: 400px;
+    padding: 1rem;
+    word-wrap: break-word; /* Ensures long lines break */
+    white-space: normal; /* Explicitly allow wrapping */
+}
+
+.content{
+    position: absolute;
+    bottom: 15%;
+    left: 10%;
+    color: white;
+    white-space: nowrap;
+    text-shadow: 0 0 10px #00ffff, 0 0 20px #ff00ff;
+    font-family: monospace;
+    z-index: 10;
+}
+
+.btn{
+    background: linear-gradient(45deg, #00ffff, #ff00ff);
+    border: none;
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    margin-left: 20px;
+    border-radius: 30px;
+    color: black;
+    box-shadow: 0 0 15px #00ffff;
+    transition: transform 0.2s;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+    .content {
+        left: 5%;
+        bottom: 10%;
+        right: 5%;
+    }
+    .title {
+        font-size: 2.5rem;
+        letter-spacing: 0.1em;
+    }
+    .subtitle {
+        font-size: 1rem;
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .up_title {
+        font-size: 20px;
+        padding: 6px 12px;
+    }
+    .title {
+        font-size: 1.8rem;
+    }
+    .subtitle {
+        font-size: 0.9rem;
+        padding: 0.8rem;
+    }
+    .btn {
+        font-size: 0.8rem;
+        padding: 8px 20px;
+    }
+    .content {
+        left: 3%;
+        right: 3%;
+    }
+}

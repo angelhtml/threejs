@@ -1,0 +1,146 @@
+.tech{
+    border-top: 1px solid #ffbef52f;
+    box-shadow: 0 -10px 100px 10px rgba(255, 163, 250, 0.315);
+    margin-top: 6rem;
+}
+.techtitle{
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 2rem;
+    text-shadow: 0 1px 1px #0ff;
+}
+.techdescribtions{
+    color: #cccccc;
+    font-size: .9rem;
+    padding: 0px;
+}
+.techcontainer{
+    display: flex;
+}
+.techbox1{
+    flex: 33%;
+}
+.techbox2{
+    flex: 33%;
+}
+.techbox3{
+    flex: 33%;
+}
+.techcontent{
+    border-bottom: 1px solid rgba(255, 0, 238, 0.363);
+}
+.techImage {
+    width: 100%;
+    height: 230px;
+}
+
+.marquee{
+    display: flex;
+    width: 40rem;
+    gap: 4rem;
+    justify-content: center;
+    align-items: center;
+    /*margin-left: calc((100% - 16rem)/2);*/
+    animation-name: marquee;
+    animation-duration: 16s;
+    animation-iteration-count: infinite;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+    padding: .5rem;
+}
+.tech_stack{
+    width: 16rem;
+    overflow-x: hidden;
+    margin-left: calc((100% - 16rem)/2);
+}
+
+.icon{
+    color:whitesmoke;
+    font-size: 2rem;
+}
+
+.experience_container{
+    display: flex;
+    max-width: 28rem;
+    margin-left: calc((100% - 28rem)/2);
+    flex-direction: column;
+}
+
+.image_container{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin-left: 5%;
+    margin-top: 6rem;
+}
+.slider_box{
+    flex: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.text_box{
+    flex: 50%;
+}
+.text_title{
+    margin-top: 2rem;
+    font-size: 1.8rem;
+    background: #00FFFF;
+    background: linear-gradient(to right, #00FFFF 0%, #FF00FF 30%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: left;
+    padding: 0px 10px;
+}
+.description{
+    color: #cfcfcf;
+    font-size: 1.2rem;
+    text-align: left;
+    padding: 0px 10px;
+}
+
+@media screen and (max-width: 768px){
+    .techcontainer{
+        flex-direction: column;
+    }
+    .techdescribtions{
+        font-size: 1rem;
+    }
+    .image_container{
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 468px){
+    .experience_container{
+        max-width: 100%;
+        margin-left: 0;
+        padding: 15px;
+    }
+    .tech_stack{
+        width: 100%;
+        margin-left: 0;
+    }
+    .techtitle{
+        font-size: 1.5rem;
+    }
+    .techdescribtions{
+        font-size: 1.1rem;
+    }
+    .text_title{
+        font-size: 1.5rem;
+    }
+    .description{
+        font-size: 1.1rem;
+    }
+}
+
+@keyframes marquee{
+  0%{
+    transform: translateX(-100%);
+  }
+  100%{
+    transform: translateX(12rem);
+  }
+}

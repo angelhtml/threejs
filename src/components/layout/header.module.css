@@ -1,0 +1,34 @@
+.header{
+    position: fixed;
+    width: 100vw;
+    z-index: 20;
+}
+.links {
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.164);
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(9px);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    width: calc(100% - 10px);
+    margin-left: 0%;
+    display: flex;
+    gap: 1rem;
+    
+}
+
+.links a{
+    color: rgb(218, 218, 218);
+    margin: 1rem;
+    &:hover{
+        color: white;
+    }
+}
+
+@media screen and (max-width: 468px){
+    .links a{
+        text-align: center;
+    }
+    .links{
+        justify-content: space-around;
+    }
+}
